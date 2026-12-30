@@ -1,0 +1,65 @@
+# Device Farm
+
+A flexible workspace for viewing several phone and tablet screens together.
+
+## Edition 1
+
+Screen grid · Desktop workspace · Temperature display · Wireless recovery · Wired connection · Connection preferences · Picture and sound · Wired tablet viewer · Tablet rotation · Alternate tablet view · Smooth tablet playback · Phone capture · Phone preview · Playback trials
+
+## Features
+
+### Screen grid
+
+Arranges screens side by side and groups selected devices for shared controls.
+
+### Desktop workspace
+
+Brings the familiar screen grid and controls into a desktop window.
+
+### Temperature display
+
+Shows temperature readings alongside the screens of supported devices.
+
+### Wireless recovery
+
+Helps an interrupted screen rejoin the grid independently of other screens.
+
+### Wired connection
+
+Lets a connected device share internet access while its screen stays visible.
+
+### Connection preferences
+
+Gives each wired device its own connection choices, including a backup option.
+
+### Picture and sound
+
+Pairs video with its matching sound as both arrive over a cable.
+
+### Wired tablet viewer
+
+Combines a tablet picture, sound and touch controls in a browser window.
+
+### Tablet rotation
+
+Keeps touch controls aligned with the picture when a tablet turns sideways.
+
+### Alternate tablet view
+
+Offers a separate view for checking a tablet when the usual picture is unavailable.
+
+### Smooth tablet playback
+
+Adjusts picture and sound timing for older tablets across wired and wireless viewing.
+
+### Phone capture
+
+Brings a phone screen, optional sound and touch input into the same session.
+
+### Phone preview
+
+Lets viewers see the phone display before choosing to interact with it.
+
+### Playback trials
+
+Recreates interruptions with sample video to compare how different viewers recover.
