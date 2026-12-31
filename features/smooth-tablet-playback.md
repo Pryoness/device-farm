@@ -2,4 +2,4 @@
 
 Adjusts picture and sound timing for older tablets across wired and wireless viewing.
 
-Last updated in edition 1.
+Last updated in edition 3.
