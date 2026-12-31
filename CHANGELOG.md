@@ -1,5 +1,12 @@
 # Editions
 
+## Device Farm · Edition 6
+
+Updated features
+
+- **Phone preview** — Rebuilds the phone preview from shared parts and checks that the restored viewer behaves the same.
+- **Playback trials** — Recreates interruptions with sample video to compare how different viewers recover.
+
 ## Device Farm · Edition 5
 
 Updated features

@@ -2,9 +2,9 @@
 
 A flexible workspace for viewing several phone and tablet screens together.
 
-## Edition 5
+## Edition 6
 
-Screen grid · Wired tablet viewer · Smooth tablet playback
+Phone preview · Playback trials
 
 ## Features
 
@@ -58,7 +58,7 @@ Brings a phone screen, optional sound and touch input into the same session.
 
 ### Phone preview
 
-Lets viewers see the phone display before choosing to interact with it.
+Rebuilds the phone preview from shared parts and checks that the restored viewer behaves the same.
 
 ### Playback trials
 

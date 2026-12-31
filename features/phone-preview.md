@@ -1,5 +1,5 @@
 # Phone preview
 
-Lets viewers see the phone display before choosing to interact with it.
+Rebuilds the phone preview from shared parts and checks that the restored viewer behaves the same.
 
-Last updated in edition 4.
+Last updated in edition 6.
