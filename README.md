@@ -2,9 +2,9 @@
 
 A flexible workspace for viewing several phone and tablet screens together.
 
-## Edition 1
+## Edition 2
 
-Screen grid · Desktop workspace · Temperature display · Wireless recovery · Wired connection · Connection preferences · Picture and sound · Wired tablet viewer · Tablet rotation · Alternate tablet view · Smooth tablet playback · Phone capture · Phone preview · Playback trials
+Screen grid
 
 ## Features
 

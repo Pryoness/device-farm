@@ -1,5 +1,11 @@
 # Editions
 
+## Device Farm · Edition 2
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+
 ## Device Farm · Edition 1
 
 Included features
