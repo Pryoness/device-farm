@@ -1,5 +1,13 @@
 # Editions
 
+## Device Farm · Edition 5
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Wired tablet viewer** — Combines a tablet picture, sound and touch controls in a browser window.
+- **Smooth tablet playback** — Adjusts picture and sound timing for older tablets across wired and wireless viewing.
+
 ## Device Farm · Edition 4
 
 Updated features
