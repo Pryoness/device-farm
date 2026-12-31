@@ -1,5 +1,13 @@
 # Editions
 
+## Device Farm · Edition 8
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Wired tablet viewer** — Combines a tablet picture, sound and touch controls in a browser window.
+- **Phone preview** — Rebuilds the phone preview from shared parts and checks that the restored viewer behaves the same.
+
 ## Device Farm · Edition 7
 
 Updated features

@@ -2,4 +2,4 @@
 
 Arranges screens side by side and groups selected devices for shared controls.
 
-Last updated in edition 7.
+Last updated in edition 8.
