@@ -1,5 +1,14 @@
 # Editions
 
+## Device Farm · Edition 10
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Desktop workspace** — Brings the familiar screen grid and controls into a desktop window.
+- **Wireless recovery** — Helps an interrupted screen rejoin the grid independently of other screens.
+- **Connection preferences** — Gives each wired device its own connection choices, including a backup option.
+
 ## Device Farm · Edition 9
 
 Updated features
