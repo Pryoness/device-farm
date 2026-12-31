@@ -1,5 +1,16 @@
 # Editions
 
+## Device Farm · Edition 4
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Tablet rotation** — Keeps touch controls aligned with the picture when a tablet turns sideways.
+- **Alternate tablet view** — Offers a separate view for checking a tablet when the usual picture is unavailable.
+- **Smooth tablet playback** — Adjusts picture and sound timing for older tablets across wired and wireless viewing.
+- **Phone preview** — Lets viewers see the phone display before choosing to interact with it.
+- **Playback trials** — Recreates interruptions with sample video to compare how different viewers recover.
+
 ## Device Farm · Edition 3
 
 Updated features
