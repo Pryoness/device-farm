@@ -1,5 +1,12 @@
 # Editions
 
+## Device Farm · Edition 18
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Smooth tablet playback** — Adjusts picture and sound timing for older tablets across wired and wireless viewing.
+
 ## Device Farm · Edition 17
 
 Updated features

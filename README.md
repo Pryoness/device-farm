@@ -2,9 +2,9 @@
 
 A flexible workspace for viewing several phone and tablet screens together.
 
-## Edition 17
+## Edition 18
 
-Wired connection
+Screen grid · Smooth tablet playback
 
 ## Features
 
