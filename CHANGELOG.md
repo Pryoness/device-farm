@@ -1,5 +1,14 @@
 # Editions
 
+## Device Farm · Edition 11
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Tablet rotation** — Keeps touch controls aligned with the picture when a tablet turns sideways.
+- **Phone preview** — Rebuilds the phone preview from shared parts and checks that the restored viewer behaves the same.
+- **Playback trials** — Recreates interruptions with sample video to compare how different viewers recover.
+
 ## Device Farm · Edition 10
 
 Updated features

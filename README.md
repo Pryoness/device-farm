@@ -2,9 +2,9 @@
 
 A flexible workspace for viewing several phone and tablet screens together.
 
-## Edition 10
+## Edition 11
 
-Screen grid · Desktop workspace · Wireless recovery · Connection preferences
+Screen grid · Tablet rotation · Phone preview · Playback trials
 
 ## Features
 
