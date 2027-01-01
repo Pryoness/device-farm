@@ -2,9 +2,9 @@
 
 A flexible workspace for viewing several phone and tablet screens together.
 
-## Edition 11
+## Edition 12
 
-Screen grid · Tablet rotation · Phone preview · Playback trials
+Screen grid · Wired connection · Tablet rotation · Smooth tablet playback · Phone capture · Phone preview
 
 ## Features
 

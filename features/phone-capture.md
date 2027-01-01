@@ -2,4 +2,4 @@
 
 Brings a phone screen, optional sound and touch input into the same session.
 
-Last updated in edition 3.
+Last updated in edition 12.
