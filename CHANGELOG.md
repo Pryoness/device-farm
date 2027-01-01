@@ -1,5 +1,11 @@
 # Editions
 
+## Device Farm · Edition 17
+
+Updated features
+
+- **Wired connection** — Lets a connected device share internet access while its screen stays visible.
+
 ## Device Farm · Edition 16
 
 Updated features
