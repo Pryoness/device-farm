@@ -1,5 +1,13 @@
 # Editions
 
+## Device Farm · Edition 13
+
+Updated features
+
+- **Tablet rotation** — Keeps touch controls aligned with the picture when a tablet turns sideways.
+- **Smooth tablet playback** — Adjusts picture and sound timing for older tablets across wired and wireless viewing.
+- **Phone capture** — Brings a phone screen, optional sound and touch input into the same session.
+
 ## Device Farm · Edition 12
 
 Updated features
