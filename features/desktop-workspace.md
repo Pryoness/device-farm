@@ -2,4 +2,4 @@
 
 Brings the familiar screen grid and controls into a desktop window.
 
-Last updated in edition 10.
+Last updated in edition 22.

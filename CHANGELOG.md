@@ -1,5 +1,11 @@
 # Editions
 
+## Device Farm · Edition 22
+
+Updated features
+
+- **Desktop workspace** — Brings the familiar screen grid and controls into a desktop window.
+
 ## Device Farm · Edition 21
 
 Updated features
