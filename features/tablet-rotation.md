@@ -2,4 +2,4 @@
 
 Keeps touch controls aligned with the picture when a tablet turns sideways.
 
-Last updated in edition 13.
+Last updated in edition 15.
