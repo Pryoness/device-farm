@@ -1,5 +1,13 @@
 # Editions
 
+## Device Farm · Edition 19
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Tablet rotation** — Keeps touch controls aligned with the picture when a tablet turns sideways.
+- **Phone capture** — Brings a phone screen, optional sound and touch input into the same session.
+
 ## Device Farm · Edition 18
 
 Updated features
