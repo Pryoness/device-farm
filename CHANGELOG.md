@@ -1,5 +1,15 @@
 # Editions
 
+## Device Farm · Edition 24
+
+Updated features
+
+- **Screen grid** — Arranges screens side by side and groups selected devices for shared controls.
+- **Wireless recovery** — Helps an interrupted screen rejoin the grid independently of other screens.
+- **Wired connection** — Lets a connected device share internet access while its screen stays visible.
+- **Wired tablet viewer** — Combines a tablet picture, sound and touch controls in a browser window.
+- **Tablet rotation** — Keeps touch controls aligned with the picture when a tablet turns sideways.
+
 ## Device Farm · Edition 23
 
 Updated features
